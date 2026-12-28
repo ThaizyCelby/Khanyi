@@ -1,0 +1,6 @@
+pages.bak/
+*.bak
+.DS_Store
+Thumbs.db
+.vscode/
+*.log
