@@ -1,0 +1,164 @@
+/* Tailwind config colors as CSS custom properties */
+:root {
+  --bg-dark: #0F1214;
+  --bg-stone: #F6F4EF;
+  --accent-kmr: #7A1F1D;
+  --accent-amber: #C98A2E;
+  --color-obsidian: #0F1214;
+  --color-slatebed: #171C20;
+  --color-stonebg: #F6F4EF;
+  --color-kmr: #7A1F1D;
+  --color-kmr-dark: #5E1614;
+  --color-amberforge: #C98A2E;
+}
+
+/* Base styles */
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  background-color: var(--bg-stone);
+  color: #1B2026;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, .font-display {
+  font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+}
+
+/* Scroll progress indicator */
+#scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 3px;
+  width: 0%;
+  background: linear-gradient(90deg, #7A1F1D 0%, #C98A2E 100%);
+  z-index: 100;
+  transition: width 0.08s linear;
+}
+
+/* Subtle Ken Burns hero motion */
+@keyframes heroDrift {
+  0% { transform: scale(1.02) translate3d(0, 0, 0); }
+  50% { transform: scale(1.09) translate3d(-0.8%, -0.6%, 0); }
+  100% { transform: scale(1.02) translate3d(0, 0, 0); }
+}
+.hero-bg-anim {
+  animation: heroDrift 28s ease-in-out infinite;
+  will-change: transform;
+}
+
+/* Scroll reveal animations */
+.reveal {
+  opacity: 0;
+  transform: translateY(26px);
+  transition: opacity 0.72s cubic-bezier(0.22, 1, 0.36, 1), transform 0.72s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+.reveal-delay-1 { transition-delay: 0.08s; }
+.reveal-delay-2 { transition-delay: 0.16s; }
+.reveal-delay-3 { transition-delay: 0.24s; }
+.reveal-delay-4 { transition-delay: 0.32s; }
+
+/* Panel crossfade */
+@keyframes panelFadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.panel-animate {
+  animation: panelFadeIn 0.38s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+/* Header transition */
+#site-header.scrolled {
+  background-color: rgba(15, 18, 20, 0.92);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.25);
+}
+
+/* Subtle pulse beacon */
+@keyframes softPulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.55; transform: scale(1.25); }
+}
+.beacon-dot {
+  animation: softPulse 2.4s ease-in-out infinite;
+}
+
+/* Active nav link underline */
+.nav-link {
+  position: relative;
+  padding-bottom: 2px;
+}
+.nav-link::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -2px;
+  height: 2px;
+  width: 0;
+  background-color: #C98A2E;
+  transition: width 0.25s ease;
+}
+.nav-link:hover::after,
+.nav-link.active::after {
+  width: 100%;
+}
+.nav-link.active {
+  color: #FFFFFF;
+}
+
+/* Reduced motion respect */
+@media (prefers-reduced-motion: reduce) {
+  .hero-bg-anim, .beacon-dot, .panel-animate { animation: none !important; }
+  .reveal { opacity: 1 !important; transform: none !important; transition: none !important; }
+}
+
+/* Modal backdrop */
+.modal-open {
+  overflow: hidden;
+}
+
+/* =====================================================
+   Logo Animation
+   ===================================================== */
+
+/* Subtle continuous float animation for the logo mark */
+@keyframes logoFloat {
+  0% { transform: translateY(0) scale(1); }
+  50% { transform: translateY(-4px) scale(1.05); }
+  100% { transform: translateY(0) scale(1); }
+}
+
+.logo-mark {
+  animation: logoFloat 4s ease-in-out infinite;
+  will-change: transform;
+}
+
+/* Pulse beacon on the logo accent dot */
+@keyframes logoPulse {
+  0%, 100% { opacity: 1; transform: scale(1); box-shadow: 0 0 0 0 rgba(201, 138, 46, 0.7); }
+  50% { opacity: 0.7; transform: scale(1.3); box-shadow: 0 0 0 8px rgba(201, 138, 46, 0); }
+}
+
+.logo-beacon {
+  animation: logoPulse 2.5s ease-in-out infinite;
+}
+
+/* Logo hover lift */
+.logo-mark:hover {
+  animation: none;
+  transform: translateY(-2px) scale(1.1);
+  transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Reduce motion for logo */
+@media (prefers-reduced-motion: reduce) {
+  .logo-mark, .logo-beacon {
+    animation: none !important;
+  }
+}

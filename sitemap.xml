@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://www.khanyimining.co.za/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://www.khanyimining.co.za/images/site_01.webp</image:loc>
+      <image:title>Khanyi Mining &amp; Resources — Hero</image:title>
+      <image:caption>Mining operations hero image</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.khanyimining.co.za/pages/about.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.khanyimining.co.za/images/site_01.webp</image:loc>
+      <image:title>About Khanyi Mining &amp; Resources</image:title>
+      <image:caption>Company overview and mission</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.khanyimining.co.za/pages/capabilities.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.khanyimining.co.za/images/site_03.webp</image:loc>
+      <image:title>Capabilities &amp; Divisions</image:title>
+      <image:caption>Service lines and divisions</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.khanyimining.co.za/pages/projects.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.khanyimining.co.za/images/site_08.webp</image:loc>
+      <image:title>Projects &amp; Track Record</image:title>
+      <image:caption>Completed projects across sectors</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.khanyimining.co.za/pages/standards.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.khanyimining.co.za/images/site_13.webp</image:loc>
+      <image:title>Safety &amp; Environmental Standards</image:title>
+      <image:caption>ISO 14001 environmental management</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.khanyimining.co.za/pages/contact.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.khanyimining.co.za/images/site_16.webp</image:loc>
+      <image:title>Contact Khanyi Mining &amp; Resources</image:title>
+      <image:caption>Contact office in Witbank</image:caption>
+    </image:image>
+  </url>
+</urlset>
