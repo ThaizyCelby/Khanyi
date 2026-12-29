@@ -2,36 +2,11 @@
 // VERIFIED DATA (Single Source of Truth from KMR PDF)
 // =====================================================
 const CORE_VALUES = [
-  {
-    num: '01',
-    title: 'Integrity',
-    icon: 'shield-check',
-    note: 'Doing what is right across every site operation, contract commitment, and partner relationship.',
-  },
-  {
-    num: '02',
-    title: 'Transparency',
-    icon: 'eye',
-    note: 'Clear reporting and open communication with clients, employees, authorities, and host communities.',
-  },
-  {
-    num: '03',
-    title: 'Fairness',
-    icon: 'scale',
-    note: 'Balanced, respectful standards across our workforce, subcontractors, and procurement engagements.',
-  },
-  {
-    num: '04',
-    title: 'Excellence',
-    icon: 'award',
-    note: 'Disciplined operational execution focused on consistent quality rather than crisis management.',
-  },
-  {
-    num: '05',
-    title: 'Speed',
-    icon: 'zap',
-    note: 'Agile mobilization and prompt, cost-effective delivery tailored to urgent site schedules.',
-  },
+  { num: '01', title: 'Integrity',    icon: 'shield-check', note: 'Doing what is right across every site operation, contract commitment, and partner relationship.' },
+  { num: '02', title: 'Transparency', icon: 'eye',          note: 'Clear reporting and open communication with clients, employees, authorities, and host communities.' },
+  { num: '03', title: 'Fairness',     icon: 'scale',        note: 'Balanced, respectful standards across our workforce, subcontractors, and procurement engagements.' },
+  { num: '04', title: 'Excellence',   icon: 'award',        note: 'Disciplined operational execution focused on consistent quality rather than crisis management.' },
+  { num: '05', title: 'Speed',        icon: 'zap',          note: 'Agile mobilization and prompt, cost-effective delivery tailored to urgent site schedules.' },
 ];
 
 const DIVISIONS = [
@@ -109,83 +84,20 @@ const DIVISIONS = [
   },
 ];
 
-// Remaining 4 service lines (no duplication of the 4 featured above)
 const SUPPLY_LINES = [
-  {
-    icon: 'hard-hat',
-    title: 'Mining Supply',
-    detail: 'Engineering supply, Personal Protective Equipment (PPE), plus mining project design and management.',
-    service: 'Mining Supply',
-  },
-  {
-    icon: 'gem',
-    title: 'Ore Supply',
-    detail: 'Dependable sourcing and supply across coal, iron, chrome, and industrial minerals.',
-    service: 'Ore Supply',
-  },
-  {
-    icon: 'compass',
-    title: 'Drilling Services',
-    detail: 'Precision directional, horizontal, and vertical drilling tailored to site geology.',
-    service: 'Drilling Services',
-  },
-  {
-    icon: 'layers',
-    title: 'Pipe & Cable Bridges',
-    detail: 'Sewer and irrigation pipe infrastructure, pipe jacking, and engineered cable bridges.',
-    service: 'Trenchless Solutions',
-  },
+  { icon: 'hard-hat', title: 'Mining Supply',    detail: 'Engineering supply, Personal Protective Equipment (PPE), plus mining project design and management.', service: 'Mining Supply' },
+  { icon: 'gem',      title: 'Ore Supply',       detail: 'Dependable sourcing and supply across coal, iron, chrome, and industrial minerals.',                   service: 'Ore Supply' },
+  { icon: 'compass',  title: 'Drilling Services', detail: 'Precision directional, horizontal, and vertical drilling tailored to site geology.',                    service: 'Drilling Services' },
+  { icon: 'layers',   title: 'Pipe & Cable Bridges', detail: 'Sewer and irrigation pipe infrastructure, pipe jacking, and engineered cable bridges.',              service: 'Trenchless Solutions' },
 ];
 
 const PROJECTS = [
-  {
-    id: 'loskop',
-    name: 'Loskop Coal Mine',
-    role: 'Mining Contractor',
-    category: 'contractor',
-    sector: 'Coal Mining',
-    summary: 'Delivered contract opencast mining operations at Loskop Coal Mine, executing disciplined site support aligned with production targets.',
-  },
-  {
-    id: 'black-chrome',
-    name: 'Black Chrome Mine',
-    role: 'Sub-contracting',
-    category: 'subcontract',
-    sector: 'Chrome Mining',
-    summary: 'Executed specialized sub-contracting services supporting ongoing chrome extraction operations with dependable turnaround.',
-  },
-  {
-    id: 'sekhukhune',
-    name: 'Sekhukhune Municipality',
-    role: 'Levelling & Trenchless Solutions',
-    category: 'municipal',
-    sector: 'Public Infrastructure',
-    summary: 'Completed site levelling alongside non-disruptive trenchless underground installation work for Sekhukhune Municipality.',
-  },
-  {
-    id: 'sithemba',
-    name: 'Sithemba Coal Mine',
-    role: 'Mining Contractor',
-    category: 'contractor',
-    sector: 'Coal Mining',
-    summary: 'Contracted for full mining operations support at Sithemba Coal Mine, prioritizing consistent delivery and safe site practice.',
-  },
-  {
-    id: 'marriana',
-    name: 'Marriana Mining',
-    role: 'Mining Contractor',
-    category: 'contractor',
-    sector: 'Mining Operations',
-    summary: 'Partnered as a mining contractor delivering reliable workforce coordination and operational support across site activities.',
-  },
-  {
-    id: 'gracelica',
-    name: 'Gracelica Mining (Silica)',
-    role: 'Mining Contractor',
-    category: 'contractor',
-    sector: 'Silica Mining',
-    summary: 'Served as mining contractor on silica operations, maintaining dependable service delivery and compliance throughout.',
-  },
+  { id: 'loskop',       name: 'Loskop Coal Mine',        role: 'Mining Contractor',           category: 'contractor',  sector: 'Coal Mining',         summary: 'Delivered contract opencast mining operations at Loskop Coal Mine, executing disciplined site support aligned with production targets.' },
+  { id: 'black-chrome', name: 'Black Chrome Mine',       role: 'Sub-contracting',             category: 'subcontract', sector: 'Chrome Mining',       summary: 'Executed specialized sub-contracting services supporting ongoing chrome extraction operations with dependable turnaround.' },
+  { id: 'sekhukhune',   name: 'Sekhukhune Municipality', role: 'Levelling & Trenchless Solutions', category: 'municipal', sector: 'Public Infrastructure', summary: 'Completed site levelling alongside non-disruptive trenchless underground installation work for Sekhukhune Municipality.' },
+  { id: 'sithemba',     name: 'Sithemba Coal Mine',      role: 'Mining Contractor',           category: 'contractor',  sector: 'Coal Mining',         summary: 'Contracted for full mining operations support at Sithemba Coal Mine, prioritizing consistent delivery and safe site practice.' },
+  { id: 'marriana',     name: 'Marriana Mining',         role: 'Mining Contractor',           category: 'contractor',  sector: 'Mining Operations',   summary: 'Partnered as a mining contractor delivering reliable workforce coordination and operational support across site activities.' },
+  { id: 'gracelica',    name: 'Gracelica Mining (Silica)', role: 'Mining Contractor',         category: 'contractor',  sector: 'Silica Mining',       summary: 'Served as mining contractor on silica operations, maintaining dependable service delivery and compliance throughout.' },
 ];
 
 const STANDARDS_DATA = {
@@ -199,15 +111,15 @@ const STANDARDS_DATA = {
     badge: 'Revised Every 2 Years',
     badgeDetail: 'Safety, Health, AIDS & Environmental policies are reviewed at least every second year to stay aligned with updated legislation.',
     items: [
-      { icon: 'heart-pulse', label: 'Personal injury & illness prevention' },
-      { icon: 'shield-alert', label: 'Damage control for property & environment' },
-      { icon: 'gavel', label: 'Full compliance with applicable legislation' },
+      { icon: 'heart-pulse',    label: 'Personal injury & illness prevention' },
+      { icon: 'shield-alert',   label: 'Damage control for property & environment' },
+      { icon: 'gavel',          label: 'Full compliance with applicable legislation' },
       { icon: 'clipboard-check', label: 'Compliance with company policies' },
-      { icon: 'user-check', label: 'Strict operational Code of Conduct' },
-      { icon: 'lock', label: 'Site conservation & security' },
+      { icon: 'user-check',     label: 'Strict operational Code of Conduct' },
+      { icon: 'lock',           label: 'Site conservation & security' },
     ],
     actionLabel: 'Request Safety Briefing',
-    actionService: 'Mining Supply',
+    actionService: 'Safety Briefing', /* PATCH: was 'Mining Supply' — now matches the option below */
   },
   env: {
     label: 'General Environmental Policy',
@@ -219,14 +131,14 @@ const STANDARDS_DATA = {
     badge: 'Policy Available on Request',
     badgeDetail: 'We maintain transparent relations with employees, relevant authorities, and host communities.',
     items: [
-      { icon: 'leaf', label: 'Responsible land, raw material & resource use' },
-      { icon: 'activity', label: 'ISO 14001 monitoring & performance auditing' },
-      { icon: 'file-check', label: 'Strict conformance to environmental legislation' },
-      { icon: 'cpu', label: 'Best affordable preventive technology' },
-      { icon: 'recycle', label: 'Waste reduction, recovery & recycling' },
-      { icon: 'trees', label: 'Rehabilitation of previously mined areas' },
-      { icon: 'trending-up', label: 'Continual environmental improvement' },
-      { icon: 'users', label: 'Employee, client & supplier awareness' },
+      { icon: 'leaf',          label: 'Responsible land, raw material & resource use' },
+      { icon: 'activity',      label: 'ISO 14001 monitoring & performance auditing' },
+      { icon: 'file-check',    label: 'Strict conformance to environmental legislation' },
+      { icon: 'cpu',           label: 'Best affordable preventive technology' },
+      { icon: 'recycle',       label: 'Waste reduction, recovery & recycling' },
+      { icon: 'trees',         label: 'Rehabilitation of previously mined areas' },
+      { icon: 'trending-up',   label: 'Continual environmental improvement' },
+      { icon: 'users',         label: 'Employee, client & supplier awareness' },
     ],
     actionLabel: 'Request Full Environmental Policy',
     actionService: 'Environmental Policy Request',
@@ -242,14 +154,15 @@ const INQUIRY_SERVICE_OPTIONS = [
   'Machinery Supply (Plant Hire)',
   'Ore Supply',
   'Transport (Low-Bed)',
+  'Safety Briefing',              /* PATCH: was missing — standards CTA couldn't prefill */
   'Environmental Policy Request',
 ];
 
 const PROJECT_FILTERS = [
-  { id: 'all', label: 'All Projects (6)' },
-  { id: 'contractor', label: 'Mining Contractor (4)' },
-  { id: 'subcontract', label: 'Sub-contracting (1)' },
-  { id: 'municipal', label: 'Municipal (1)' },
+  { id: 'all',          label: 'All Projects (6)' },
+  { id: 'contractor',   label: 'Mining Contractor (4)' },
+  { id: 'subcontract',  label: 'Sub-contracting (1)' },
+  { id: 'municipal',    label: 'Municipal (1)' },
 ];
 
 // =====================================================
@@ -267,6 +180,18 @@ function refreshIcons() {
   if (window.lucide && typeof window.lucide.createIcons === 'function') {
     window.lucide.createIcons();
   }
+}
+
+/* PATCH: new — escape user-controlled strings before writing via innerHTML.
+   Without this, the contact form was vulnerable to stored DOM XSS. */
+function escapeHtml(value) {
+  return String(value ?? '').replace(/[&<>"']/g, (ch) => ({
+    '&': '&amp;',
+    '<': '&lt;',
+    '>': '&gt;',
+    '"': '&quot;',
+    "'": '&#39;',
+  }[ch]));
 }
 
 let toastTimer = null;
@@ -499,7 +424,7 @@ function renderProjectFilters() {
   container.innerHTML = PROJECT_FILTERS.map((f) => {
     const isActive = f.id === activeProjectFilter;
     return `
-      <button type="button" data-proj-filter="${f.id}"
+      <button type="button" data-proj-filter="${f.id}" aria-pressed="${isActive}"
         class="px-4 py-2 rounded-full text-xs sm:text-sm font-semibold transition-all duration-200 border ${
           isActive
             ? 'bg-obsidian text-white border-obsidian shadow-sm'
@@ -584,7 +509,13 @@ function openProjectModal(id) {
   const modal = document.getElementById('project-modal');
   modal.classList.remove('hidden');
   modal.classList.add('flex');
+  modal.setAttribute('aria-hidden', 'false');
   document.body.classList.add('modal-open');
+
+  /* PATCH: focus the close button so keyboard/screen-reader users land inside the dialog */
+  const closeBtn = document.getElementById('close-project-modal');
+  if (closeBtn) closeBtn.focus();
+
   refreshIcons();
 }
 
@@ -593,6 +524,7 @@ function closeProjectModal() {
   if (!modal) return;
   modal.classList.add('hidden');
   modal.classList.remove('flex');
+  modal.setAttribute('aria-hidden', 'true');
   document.body.classList.remove('modal-open');
 }
 
@@ -604,9 +536,9 @@ function renderStandardsPanel() {
   if (!panel) return;
   const data = STANDARDS_DATA[activeStandardTab];
 
-  // Update toggle button styles
   document.querySelectorAll('.standard-tab-btn').forEach((btn) => {
     const isActive = btn.dataset.standardTab === activeStandardTab;
+    btn.setAttribute('aria-selected', String(isActive));
     btn.className = isActive
       ? 'standard-tab-btn px-5 py-2.5 rounded-lg text-sm font-semibold transition-all duration-200 bg-obsidian text-white shadow-sm'
       : 'standard-tab-btn px-5 py-2.5 rounded-lg text-sm font-semibold transition-all duration-200 text-[#454E57] hover:text-obsidian';
@@ -672,15 +604,18 @@ function initForm() {
   const sel = document.getElementById('inq-service');
   if (!sel) return;
 
-  sel.innerHTML = INQUIRY_SERVICE_OPTIONS.map((opt) => `<option value="${opt}">${opt}</option>`).join('');
+  sel.innerHTML = INQUIRY_SERVICE_OPTIONS
+    .map((opt) => `<option value="${escapeHtml(opt)}">${escapeHtml(opt)}</option>`)
+    .join('');
 
-  // Handle URL prefill params
   const params = new URLSearchParams(window.location.search);
   const svcParam = params.get('service');
   const msgParam = params.get('msg');
   if (svcParam && INQUIRY_SERVICE_OPTIONS.includes(svcParam)) {
     sel.value = svcParam;
   }
+  const msgEl = document.getElementById('inq-message');
+  if (msgParam && msgEl) msgEl.value = msgParam;
 
   const form = document.getElementById('inquiry-form');
   const errBox = document.getElementById('inq-error');
@@ -716,11 +651,12 @@ function initForm() {
     document.getElementById('inquiry-success-summary').textContent =
       `Thank you, ${name}. Your inquiry reference is ${ref}. You can also launch it directly in your email client below.`;
 
+    /* PATCH: every interpolated value now passes through escapeHtml() */
     document.getElementById('inquiry-receipt-details').innerHTML = `
-      <div class="flex justify-between gap-2"><span class="text-[#6B747E]">Reference</span><span class="font-mono font-semibold text-obsidian">${ref}</span></div>
-      <div class="flex justify-between gap-2"><span class="text-[#6B747E]">Service</span><span class="font-semibold text-obsidian">${service}</span></div>
-      ${company ? `<div class="flex justify-between gap-2"><span class="text-[#6B747E]">Organization</span><span class="font-semibold text-obsidian">${company}</span></div>` : ''}
-      <div class="flex justify-between gap-2"><span class="text-[#6B747E]">Reply Email</span><span class="font-semibold text-obsidian">${email}</span></div>
+      <div class="flex justify-between gap-2"><span class="text-[#6B747E]">Reference</span><span class="font-mono font-semibold text-obsidian">${escapeHtml(ref)}</span></div>
+      <div class="flex justify-between gap-2"><span class="text-[#6B747E]">Service</span><span class="font-semibold text-obsidian">${escapeHtml(service)}</span></div>
+      ${company ? `<div class="flex justify-between gap-2"><span class="text-[#6B747E]">Organization</span><span class="font-semibold text-obsidian">${escapeHtml(company)}</span></div>` : ''}
+      <div class="flex justify-between gap-2"><span class="text-[#6B747E]">Reply Email</span><span class="font-semibold text-obsidian">${escapeHtml(email)}</span></div>
     `;
 
     const subject = encodeURIComponent(`[${ref}] ${service} Inquiry — ${company || name}`);
@@ -749,7 +685,15 @@ function initScrollFeatures() {
   const header = document.getElementById('site-header');
   const progress = document.getElementById('scroll-progress');
   const navLinks = Array.from(document.querySelectorAll('.nav-link'));
-  const sections = navLinks.map((a) => document.querySelector(a.getAttribute('href'))).filter(Boolean);
+
+  /* PATCH: only hash links become section spies.
+     Original code called querySelector('about.html') etc. which always returned
+     null and did wasted DOM work on every scroll frame. */
+  const sections = navLinks
+    .map((a) => a.getAttribute('href'))
+    .filter((href) => href && href.startsWith('#'))
+    .map((href) => document.querySelector(href))
+    .filter(Boolean);
 
   function onScroll() {
     const y = window.scrollY || 0;
@@ -757,21 +701,21 @@ function initScrollFeatures() {
     if (progress) progress.style.width = max > 0 ? `${Math.min(100, (y / max) * 100)}%` : '0%';
     if (header) header.classList.toggle('scrolled', y > 40);
 
-    // Active section spy (only meaningful on index.html)
-    let current = '';
-    sections.forEach((sec) => {
-      const rect = sec.getBoundingClientRect();
-      if (rect.top <= 160 && rect.bottom > 160) current = '#' + sec.id;
-    });
-    navLinks.forEach((a) => {
-      a.classList.toggle('active', a.getAttribute('href') === current);
-    });
+    if (sections.length) {
+      let current = '';
+      sections.forEach((sec) => {
+        const rect = sec.getBoundingClientRect();
+        if (rect.top <= 160 && rect.bottom > 160) current = '#' + sec.id;
+      });
+      navLinks.forEach((a) => {
+        a.classList.toggle('active', a.getAttribute('href') === current);
+      });
+    }
   }
 
   window.addEventListener('scroll', onScroll, { passive: true });
   onScroll();
 
-  // Scroll reveal observer
   if ('IntersectionObserver' in window) {
     const io = new IntersectionObserver(
       (entries) => {
@@ -789,7 +733,6 @@ function initScrollFeatures() {
     document.querySelectorAll('.reveal').forEach((el) => el.classList.add('visible'));
   }
 
-  // Smooth count-up hero numbers
   document.querySelectorAll('[data-counter]').forEach((el) => {
     const target = parseInt(el.dataset.counter, 10);
     const start = parseInt(el.dataset.start || '0', 10);
@@ -805,55 +748,29 @@ function initScrollFeatures() {
   });
 }
 
-// =====================================================
-// SEAMLESS VIDEO LOOP (prevents cutting/freezing on restart)
-// =====================================================
-function initSeamlessVideoLoop() {
-  document.querySelectorAll('video[loop]').forEach((video) => {
-    const restart = () => {
-      try {
-        video.currentTime = 0;
-        video.play().catch(() => { /* autoplay may be blocked */ });
-      } catch (e) { /* sandbox safe */ }
-    };
-    video.addEventListener('ended', restart, { passive: true });
-    // Also restart slightly before end to avoid any freeze frame
-    video.addEventListener('timeupdate', () => {
-      if (video.duration > 0 && video.currentTime >= video.duration - 0.3) {
-        restart();
-      }
-    }, { passive: true });
-  });
-}
-document.addEventListener('DOMContentLoaded', () => {
-  // Page detection
-  const isAbout = !!document.getElementById('values-list');
-  const isCapabilities = !!document.getElementById('division-tabs');
-  const isProjects = !!document.getElementById('projects-grid');
-  const isStandards = !!document.getElementById('standards-panel');
-  const isContact = !!document.getElementById('inq-service');
+/* PATCH: DELETED initSeamlessVideoLoop().
+   It restarted video at duration - 0.3s, which cut the final frames and
+   fought the native `loop` attribute — causing visible jumps. Native `loop`
+   is correct; let the browser handle it. */
 
-  // Shared features (run on all pages)
-  if (isAbout) renderValues();
-  if (isCapabilities) {
-    renderDivisionTabs();
-    renderDivisionShowcase();
-    renderSupplyCards();
-  }
-  if (isProjects) {
-    renderProjectFilters();
-    renderProjectsGrid();
-  }
-  if (isStandards) {
-    renderStandardsPanel();
-  }
-  if (isContact) {
-    initForm();
-  }
+// =====================================================
+// INITIALIZE
+// =====================================================
+document.addEventListener('DOMContentLoaded', () => {
+  const isAbout        = !!document.getElementById('values-list');
+  const isCapabilities = !!document.getElementById('division-tabs');
+  const isProjects     = !!document.getElementById('projects-grid');
+  const isStandards    = !!document.getElementById('standards-panel');
+  const isContact      = !!document.getElementById('inq-service');
+
+  if (isAbout)        renderValues();
+  if (isCapabilities) { renderDivisionTabs(); renderDivisionShowcase(); renderSupplyCards(); }
+  if (isProjects)     { renderProjectFilters(); renderProjectsGrid(); }
+  if (isStandards)    renderStandardsPanel();
+  if (isContact)      initForm();
 
   initScrollFeatures();
 
-  // Standard tab toggle listeners (standards.html)
   if (isStandards) {
     document.querySelectorAll('.standard-tab-btn').forEach((btn) => {
       btn.addEventListener('click', () => {
@@ -864,12 +781,10 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  // Copy buttons
   document.querySelectorAll('.copy-btn').forEach((btn) => {
     btn.addEventListener('click', () => copyText(btn.dataset.copy));
   });
 
-  // Prefill CTA buttons (nav data-prefill-service)
   document.querySelectorAll('[data-prefill-service]').forEach((btn) => {
     btn.addEventListener('click', (e) => {
       e.preventDefault();
@@ -877,7 +792,6 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
-  // Modal close events (projects.html)
   if (isProjects) {
     document.getElementById('close-project-modal').addEventListener('click', closeProjectModal);
     document.getElementById('modal-close-secondary').addEventListener('click', closeProjectModal);
@@ -885,9 +799,30 @@ document.addEventListener('DOMContentLoaded', () => {
     document.addEventListener('keydown', (e) => {
       if (e.key === 'Escape') closeProjectModal();
     });
+
+    /* PATCH: projects.html has a #video-play-btn that previously had no handler.
+       Wire it up so the field video plays on click. */
+    const playBtn = document.getElementById('video-play-btn');
+    const fieldVideo = document.getElementById('field-video');
+    if (playBtn && fieldVideo) {
+      playBtn.addEventListener('click', () => {
+        if (fieldVideo.paused) {
+          fieldVideo.play().catch(() => {});
+        } else {
+          fieldVideo.pause();
+        }
+      });
+      fieldVideo.addEventListener('play', () => {
+        playBtn.innerHTML = '<i data-lucide="pause" class="w-5 h-5" aria-hidden="true"></i>';
+        refreshIcons();
+      });
+      fieldVideo.addEventListener('pause', () => {
+        playBtn.innerHTML = '<i data-lucide="play" class="w-5 h-5 ml-0.5" aria-hidden="true"></i>';
+        refreshIcons();
+      });
+    }
   }
 
-  // Mobile menu toggle
   const mobileBtn = document.getElementById('mobile-menu-btn');
   const mobileMenu = document.getElementById('mobile-menu');
   if (mobileBtn && mobileMenu) {
@@ -903,9 +838,6 @@ document.addEventListener('DOMContentLoaded', () => {
       });
     });
   }
-
-  // Seamless video loop (prevents cutting/freezing on restart)
-  initSeamlessVideoLoop();
 
   refreshIcons();
 });
