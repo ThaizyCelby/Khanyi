@@ -4,3 +4,4 @@ pages.bak/
 Thumbs.db
 .vscode/
 *.log
+node_modules/
