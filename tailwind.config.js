@@ -23,10 +23,3 @@ module.exports = {
   },
   plugins: [],
 };
-
-content: [
-  "./index.html",
-  "./pages/**/*.html",
-  "./js/**/*.js",
-  "!./js/vendor/**",   // add this line
-],
